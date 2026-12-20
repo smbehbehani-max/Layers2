@@ -1,4 +1,4 @@
-# Weekly self-check 2026-12-13
+# Weekly self-check 2026-12-20
 
 I ran the rule checks on every record. Proofreading did not run: the `ANTHROPIC_API_KEY` secret is not set.
 
